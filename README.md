@@ -36,3 +36,4 @@ The proxy fetches patient data from the Coalition Technologies API server-side, 
 - Vanilla HTML / CSS / JavaScript
 - Chart.js (blood pressure graph)
 - Node.js built-in `http` / `https` (proxy, no dependencies)
+<img width="1710" height="1112" alt="Screenshot 2026-04-16 at 7 21 21 PM" src="https://github.com/user-attachments/assets/33accf0a-aee6-4e40-bebd-4606b0a24993" />
